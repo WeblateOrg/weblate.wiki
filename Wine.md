@@ -10,3 +10,6 @@ The test server can be found at:
 Changes in Git repository are exported as:
 
     git://git.weblate.org/wine-master.git
+
+Please note that due to enabled lazy commits, the repository will not
+immediatelly get changes made in web interface.
