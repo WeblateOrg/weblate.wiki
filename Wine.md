@@ -5,11 +5,18 @@ for merging translations back right now.
 
 The test server can be found at:
 
-    http://wine.weblate.org/
+<http://wine.weblate.org/>
 
 Changes in Git repository are exported as:
 
     git://git.weblate.org/wine-master.git
 
 Please note that due to enabled lazy commits, the repository will not
-immediatelly get changes made in web interface.
+immediately get changes made in web interface.
+
+To review changes in your existing wine checkout you can do:
+
+    git remote add weblate git://git.weblate.org/wine-master.git
+    git remote update
+    git log origin/master..weblate/master
+    git diff origin/master..weblate/master
