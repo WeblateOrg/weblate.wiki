@@ -19,4 +19,6 @@ To review changes in your existing wine checkout you can do:
     git log origin/master..weblate/master
     git diff origin/master..weblate/master
 
-## Information about setup
+# Information about setup
+
+This is pretty much standard Weblate installation, lazy commits and offloaded indexing are enabled.
