@@ -18,3 +18,5 @@ To review changes in your existing wine checkout you can do:
     git remote update
     git log origin/master..weblate/master
     git diff origin/master..weblate/master
+
+## Information about setup
