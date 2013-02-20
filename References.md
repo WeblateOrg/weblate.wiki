@@ -14,3 +14,11 @@ OsmAnd
 ------
 
 Various parts of [OsmAnd](http://osmand.net/) are being translated at <http://translate.osmand.net/>.
+
+Freeplane
+---------
+
+[Freeplane](http://freeplane.sourceforge.net/), free map minding tool is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/freeplane/>.
+
+
+[h]:http://weblate.org/en/hosting/
