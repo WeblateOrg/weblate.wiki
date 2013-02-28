@@ -20,5 +20,10 @@ Freeplane
 
 [Freeplane](http://freeplane.sourceforge.net/), free map minding tool is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/freeplane/>.
 
+ARandR
+------
+
+[ARandR](http://christian.amsuess.com/tools/arandr/), an another XRandR GUI is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/arandr/>.
+
 
 [h]:http://weblate.org/en/hosting/
