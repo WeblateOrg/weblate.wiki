@@ -25,5 +25,9 @@ ARandR
 
 [ARandR](http://christian.amsuess.com/tools/arandr/), an another XRandR GUI is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/arandr/>.
 
+MusicBottle
+-----------
+
+[MusicBottle](https://wiki.musicbrainz.org/MusicBottle), an interface to MusicBrainz is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/musicbottle/>.
 
 [h]:http://weblate.org/en/hosting/
