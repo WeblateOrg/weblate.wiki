@@ -30,4 +30,8 @@ MusicBottle
 
 [MusicBottle](https://wiki.musicbrainz.org/MusicBottle), an interface to MusicBrainz is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/musicbottle/>.
 
+Greenheart Games
+----------------
+
+[Greenheart Games] (http://www.greenheartgames.com) is using a self-hosted weblate to translate their games at <http://translate.greenheartgames.com>
 [h]:http://weblate.org/en/hosting/
