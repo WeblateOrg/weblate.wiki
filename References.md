@@ -34,4 +34,10 @@ Greenheart Games
 ----------------
 
 [Greenheart Games] (http://www.greenheartgames.com) is using a self-hosted weblate to translate their games at <http://translate.greenheartgames.com>
+
+Unknown Horizons
+----------------
+
+[Unknown Horizons](http://www.unknown-horizons.org/) is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/uh/>.
+
 [h]:http://weblate.org/en/hosting/
