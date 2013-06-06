@@ -40,4 +40,9 @@ Unknown Horizons
 
 [Unknown Horizons](http://www.unknown-horizons.org/) is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/uh/>.
 
+KLets
+-----
+
+[KLets](http://www.voicecontrolapp.com/) is using self-hosted weblate to trasnlate their application at <http://translate.voicecontrolapp.com/>.
+
 [h]:http://weblate.org/en/hosting/
