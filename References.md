@@ -43,6 +43,11 @@ Unknown Horizons
 KLets
 -----
 
-[KLets](http://www.voicecontrolapp.com/) is using self-hosted weblate to trasnlate their application at <http://translate.voicecontrolapp.com/>.
+[KLets](http://www.voicecontrolapp.com/) is using self-hosted weblate to translate their application at <http://translate.voicecontrolapp.com/>.
+
+Netzob
+------
+
+[Netzob](http://www.netzob.org/), a tool for reverse engineering, traffic generation and fuzzing of communication protocols is being translated at <https://qa.netzob.org/weblate>.
 
 [h]:http://weblate.org/en/hosting/
