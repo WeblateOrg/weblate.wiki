@@ -50,4 +50,9 @@ Netzob
 
 [Netzob](http://www.netzob.org/), a tool for reverse engineering, traffic generation and fuzzing of communication protocols is being translated at <https://qa.netzob.org/weblate>.
 
+CopyIt!
+-------
+
+CopyIt! is a app to share your clipboard across all kinds of devices. We use Weblate to translate our apps at <http://weblate.mms-projects.net/engage/copyit/>
+
 [h]:http://weblate.org/en/hosting/
