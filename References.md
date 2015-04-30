@@ -55,4 +55,8 @@ CopyIt!
 
 CopyIt! is a app to share your clipboard across all kinds of devices. We use Weblate to translate our apps at <http://weblate.mms-projects.net/engage/copyit/>
 
+MultiMC
+-------
+<http://weblate.robotbrain.info/>
+
 [h]:http://weblate.org/en/hosting/
