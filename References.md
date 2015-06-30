@@ -58,4 +58,12 @@ FreePBX
 -------
 <http://weblate.freepbx.org/>
 
+Aponia
+------
+<http://translate.aponia.com/>
+
+OpenEstate
+----------
+<http://i18n.openestate.org/>
+
 [h]:http://weblate.org/en/hosting/
