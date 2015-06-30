@@ -13,7 +13,7 @@ The Debian Handbook
 OsmAnd
 ------
 
-Various parts of [OsmAnd](http://osmand.net/) are being translated at <http://translate.osmand.net/>.
+Various parts of [OsmAnd](http://osmand.net/) are being translated using [hosted Weblate][h] at <http://hosted.weblate.org/projects/osmand/>.
 
 Freeplane
 ---------
@@ -29,11 +29,6 @@ MusicBottle
 -----------
 
 [MusicBottle](https://wiki.musicbrainz.org/MusicBottle), an interface to MusicBrainz is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/musicbottle/>.
-
-Greenheart Games
-----------------
-
-[Greenheart Games] (http://www.greenheartgames.com) is using a self-hosted weblate to translate their games at <http://translate.greenheartgames.com>
 
 Unknown Horizons
 ----------------
@@ -58,5 +53,9 @@ CopyIt! is a app to share your clipboard across all kinds of devices. We use Web
 MultiMC
 -------
 <http://weblate.robotbrain.info/>
+
+FreePBX
+-------
+<http://weblate.freepbx.org/>
 
 [h]:http://weblate.org/en/hosting/
