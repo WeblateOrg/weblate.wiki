@@ -66,4 +66,8 @@ OpenEstate
 ----------
 <http://i18n.openestate.org/>
 
+OpenPetra
+---------
+<https://weblate.openpetra.org/>
+
 [h]:http://weblate.org/en/hosting/
