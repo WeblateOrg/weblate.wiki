@@ -70,4 +70,16 @@ OpenPetra
 ---------
 <https://weblate.openpetra.org/>
 
+MyTrails
+--------
+<http://weblate.frogsparks.com/>
+
+Foswiki
+-------
+<http://translate.foswiki.org/>
+
+Sense Toolbox
+-------------
+<http://l10n.sensetoolbox.com/>
+
 [h]:http://weblate.org/en/hosting/
