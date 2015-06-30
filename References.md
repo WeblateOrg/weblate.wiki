@@ -3,7 +3,7 @@ Are you using Weblate? Please share your reference here.
 phpMyAdmin
 ----------
 
-[phpMyAdmin](http://www.phpmyadmin.net/), the most popular tool to manage MySQL, is using Weblate for translating several active branches and documentation at <http://l10n.cihar.com/>.
+[phpMyAdmin](http://www.phpmyadmin.net/), the most popular tool to manage MySQL, is using Weblate for translating several active branches and documentation at [hosted Weblate][h].
 
 The Debian Handbook
 --------------------
