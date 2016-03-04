@@ -82,4 +82,24 @@ Sense Toolbox
 -------------
 <http://l10n.sensetoolbox.com/>
 
+Luckydroid
+----------
+<http://translate.luckydroid.com/>
+
+Treasology
+----------
+<http://translate.terasology.org/>
+
+Runalyze
+--------
+<http://translate.runalyze.de/>
+
+openSUSE
+--------
+<https://l10n.opensuse.org/>
+
+parolu
+------
+<https://translate.parolu.de/>
+
 [h]:http://weblate.org/en/hosting/
