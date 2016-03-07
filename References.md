@@ -107,4 +107,8 @@ parolu
 ------
 <https://translate.parolu.de/>
 
+MyPokerBot
+----------
+<http://translate.mypokerbot.com/>
+
 [h]:http://weblate.org/en/hosting/
