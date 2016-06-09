@@ -111,4 +111,8 @@ MyPokerBot
 ----------
 <http://translate.mypokerbot.com/>
 
+sensegram
+---------
+<http://translate.sensegram.com/>
+
 [h]:http://weblate.org/en/hosting/
