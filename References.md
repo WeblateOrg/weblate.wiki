@@ -115,4 +115,8 @@ sensegram
 ---------
 <http://translate.sensegram.com/>
 
+TrueOS
+------
+<https://weblate.trueos.org/>
+
 [h]:http://weblate.org/en/hosting/
