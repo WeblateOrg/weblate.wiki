@@ -119,4 +119,8 @@ TrueOS
 ------
 <https://weblate.trueos.org/>
 
+MCEdit
+------
+<http://weblate.mcedit.net/>
+
 [h]:http://weblate.org/en/hosting/
