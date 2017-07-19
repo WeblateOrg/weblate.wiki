@@ -123,4 +123,9 @@ MCEdit
 ------
 <http://weblate.mcedit.net/>
 
+SecureDrop
+----------
+
+<http://weblate.securedrop.club/>
+
 [h]:http://weblate.org/en/hosting/
