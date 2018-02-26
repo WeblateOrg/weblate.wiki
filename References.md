@@ -158,4 +158,9 @@ SecureDrop
 
 <http://translate.themeparkitect.com>
 
+[https://ayana.io](Ayana)
+-------
+
+<https://weblate.ayana.io> saying [this](https://twitter.com/ayanadiscord/status/844945394920574978) about the use of Weblate
+
 [h]:http://weblate.org/en/hosting/
