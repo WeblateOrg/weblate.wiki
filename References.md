@@ -163,4 +163,17 @@ SecureDrop
 
 <https://weblate.ayana.io> saying [this](https://twitter.com/ayanadiscord/status/844945394920574978) about the use of Weblate
 
+<https://translate.quickpay.net>
+<https://weblate.duniter.org>
+<http://developer.telldus.com/translate/>
+<weblate.iet.open.ac.uktranslate.clevermobile.net>
+<https://translate.webtrees.net>
+<https://www.openhub.net/p/weblate/analyses/latest/languages_summary>
+<https://translations.scummvm.org>
+<https://weblate.replaymod.com>
+<https://www.asiga.com/translate/>
+<https://translate.kopano.io>
+<translate.dieforvalhalla.com>
+<https://i18n.facturascripts.com>
+
 [h]:http://weblate.org/en/hosting/
