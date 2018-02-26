@@ -15,11 +15,6 @@ OsmAnd
 
 Various parts of [OsmAnd](http://osmand.net/) are being translated using [hosted Weblate][h] at <http://hosted.weblate.org/projects/osmand/>.
 
-Aptoide
--------
-
-Various parts of [Aptoide](http://www.aptoide.com/) are being translated using [hosted Weblate][h] at <http://hosted.weblate.org/projects/aptoide/>.
-
 Freeplane
 ---------
 
