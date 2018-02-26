@@ -153,4 +153,9 @@ SecureDrop
 
 <https://translate.pdfforge.org>
 
+[Parkitect](themeparkitect.com)
+-----------
+
+<http://translate.themeparkitect.com>
+
 [h]:http://weblate.org/en/hosting/
