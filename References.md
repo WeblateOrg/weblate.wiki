@@ -133,4 +133,9 @@ SecureDrop
 
 <https://l10n.elementary.io/>
 
+[Tails Website](https://tails.boum.org/)
+-------------
+
+https://translate.tails.boum.org/
+
 [h]:http://weblate.org/en/hosting/
