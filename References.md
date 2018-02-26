@@ -128,4 +128,9 @@ SecureDrop
 
 <http://weblate.securedrop.club/>
 
+[elementary OS](https://elementary.io)
+-------------
+
+<https://l10n.elementary.io/>
+
 [h]:http://weblate.org/en/hosting/
