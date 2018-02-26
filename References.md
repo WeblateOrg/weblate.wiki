@@ -140,6 +140,12 @@ SecureDrop
 
 [UBports](https://ubports.com)
 ---------
+
 <https://translate.ubports.com>
+
+[itch.io](https://itch.io)
+---------
+
+<https://weblate.itch.ovh>
 
 [h]:http://weblate.org/en/hosting/
