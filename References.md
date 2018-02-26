@@ -158,7 +158,7 @@ SecureDrop
 
 <https://weblate.ayana.io> saying [this](https://twitter.com/ayanadiscord/status/844945394920574978) about the use of Weblate
 
-[QuickPay])https://quickpay.net)
+[QuickPay](https://quickpay.net)
 ----------
 
 <https://translate.quickpay.net>
