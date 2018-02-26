@@ -171,6 +171,5 @@ SecureDrop
 <translate.dieforvalhalla.com>
 <https://i18n.facturascripts.com>
 <weblate.freepbx.org> Code agreement license needed to contribute
-<https://weblate.openpetra.org>
 
 [h]:http://weblate.org/en/hosting/
