@@ -56,7 +56,7 @@ MultiMC
 
 FreePBX
 -------
-<http://weblate.freepbx.org/>
+<http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!)
 
 Aponia
 ------
@@ -170,6 +170,5 @@ SecureDrop
 <https://translate.kopano.io>
 <translate.dieforvalhalla.com>
 <https://i18n.facturascripts.com>
-<weblate.freepbx.org> Code agreement license needed to contribute
 
 [h]:http://weblate.org/en/hosting/
