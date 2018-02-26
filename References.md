@@ -218,4 +218,10 @@ facturascripts
 
 <https://i18n.facturascripts.com>
 
+joinmastodon
+-------------
+
+<https://weblate.joinmastodon.org>
+
+
 [h]:http://weblate.org/en/hosting/
