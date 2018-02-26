@@ -148,4 +148,9 @@ SecureDrop
 
 <https://weblate.itch.ovh>
 
+[PDFForge](http://www.pdfforge.org)
+----------
+
+<https://translate.pdfforge.org>
+
 [h]:http://weblate.org/en/hosting/
