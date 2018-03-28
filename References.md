@@ -211,7 +211,7 @@ kopano
 dieforvalhalla
 --------------
 
-<translate.dieforvalhalla.com>
+<http://translate.dieforvalhalla.com>
 
 facturascripts
 --------------
