@@ -1,1 +1,5 @@
-Security Tested By @sameerphad72![](https://cdn-images-1.medium.com/max/800/1*edsvuleNMqWgZEfjc_Mgtg.jpeg)
+Welcome to the Weblate wiki!
+
+You can find here [[References]] to Weblate usage.
+
+There is also information about [[Debian handbook translation|Debian]].
