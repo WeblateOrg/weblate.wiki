@@ -1,2 +1,3 @@
-* [Weblate Documentation](https://docs.weblate.org/)
-* [Weblate Website](https://weblate.org/)
+* [Documentation](https://docs.weblate.org/)
+* [Website](https://weblate.org/)
+* [[References]]
