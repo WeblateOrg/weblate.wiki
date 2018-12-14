@@ -25,4 +25,4 @@ This is pretty much standard Weblate installation, lazy commits and offloaded in
 
 # PoC by [letstryharder](https://hackerone.com/letstryharder)
 
-Malicious user can add Arbitrary instructions to the wiki page which is lacking the write permissions, which might eventually lead to misleading user to executing malciious commands on his system. For example downloading malicious scripts ( since attacker can potentially change those repository links provided in above instructions) and executing them.
+Malicious user can add Arbitrary instructions to the wiki page which is lacking the write permissions, which might eventually lead to misleading user to executing malciious commands on his system. For example downloading malicious scripts and executing them.
