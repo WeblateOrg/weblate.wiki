@@ -22,7 +22,3 @@ To review changes in your existing wine checkout you can do:
 # Information about setup
 
 This is pretty much standard Weblate installation, lazy commits and offloaded indexing are enabled.
-
-# PoC by [letstryharder](https://hackerone.com/letstryharder)
-
-Malicious user can add Arbitrary instructions to the wiki page which is lacking the write permissions, which might eventually lead to misleading user to executing malciious commands on his system. For example downloading malicious scripts and executing them.
