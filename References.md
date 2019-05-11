@@ -223,11 +223,6 @@ joinmastodon
 
 <https://weblate.joinmastodon.org>
 
-Fedora
--------------
-
-<https://translate.holcroft.fr/>
-
 pretix
 -------------
 
