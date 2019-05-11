@@ -223,5 +223,14 @@ joinmastodon
 
 <https://weblate.joinmastodon.org>
 
+Fedora
+-------------
+
+<https://translate.holcroft.fr/>
+
+pretix
+-------------
+
+<https://translate.pretix.eu/>
 
 [h]:http://weblate.org/en/hosting/
