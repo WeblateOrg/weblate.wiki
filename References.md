@@ -225,7 +225,10 @@ joinmastodon
 
 pretix
 -------------
-
 <https://translate.pretix.eu/>
+
+ODOO
+-------------
+<https://translation.odoo-community.org/>
 
 [h]:http://weblate.org/en/hosting/
