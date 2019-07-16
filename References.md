@@ -231,4 +231,8 @@ ODOO
 -------------
 <https://translation.odoo-community.org/>
 
+MuK IT
+-------------
+<https://weblate.mukit.at/>
+
 [h]:http://weblate.org/en/hosting/
