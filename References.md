@@ -173,10 +173,10 @@ telldus
 
 <http://developer.telldus.com/translate/>
 
-clevermobile?
+clevermobile
 ------------
 
-<weblate.iet.open.ac.uktranslate.clevermobile.net>
+<http://translate.clevermobile.net>
 
 Webtrees
 --------
@@ -234,5 +234,9 @@ ODOO
 MuK IT
 -------------
 <https://weblate.mukit.at/>
+
+Monero
+-------------
+<https://translate.getmonero.org/>
 
 [h]:http://weblate.org/en/hosting/
