@@ -1,3 +1,3 @@
 Welcome to the Weblate wiki!
 
-You can find here [[References]] to Weblate usage.
+Look at [[References]] for a list of Weblate usage.
