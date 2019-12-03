@@ -205,6 +205,10 @@ Monero
 -------------
 <https://translate.getmonero.org/>
 
+[Jellyfin](https://github.com/jellyfin/jellyfin-kodi) is a Kodi add-on
+-------------
+<https://translate.jellyfin.org/>
+
 FreePBX
 -------
 <http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!)
