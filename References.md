@@ -1,91 +1,57 @@
 Are you using Weblate? Please share your reference here.
 
-phpMyAdmin
+[phpMyAdmin](http://www.phpmyadmin.net/)
 ----------
+The most popular tool to manage MySQL. Several active translation branches and documentation at [hosted Weblate][h].
 
-[phpMyAdmin](http://www.phpmyadmin.net/), the most popular tool to manage MySQL, is using Weblate for translating several active branches and documentation at [hosted Weblate][h].
-
-The Debian Handbook
+[The Debian Administrator's Handbook](https://debian-handbook.info/)
 --------------------
-[The Debian Administrator's Handbook](http://debian-handbook.info/), comprehensive book about Debian, is being translated at <http://debian.weblate.org/>.
+Comprehensive book about Debian
+<https://debian.weblate.org/>
 
-OsmAnd
+[OsmAnd](https://osmand.net)
 ------
-Various parts of [OsmAnd](http://osmand.net/) are being translated using [hosted Weblate][h] at <http://hosted.weblate.org/projects/osmand/>.
+Translated with [hosted Weblate][h] at <https://hosted.weblate.org/projects/osmand/>.
 
-Freeplane
+[Freeplane](https://www.freeplane.org)
 ---------
-[Freeplane](http://freeplane.sourceforge.net/), free map minding tool is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/freeplane/>.
+Map minding tool translated with [hosted Weblate][h] at <https://hosted.weblate.org/projects/freeplane/>.
 
-ARandR
+[ARandR](http://christian.amsuess.com/tools/arandr/)
 ------
-[ARandR](http://christian.amsuess.com/tools/arandr/), an another XRandR GUI is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/arandr/>.
+Another XRandR GUI, translated using [hosted Weblate][h] at <https://hosted.weblate.org/projects/arandr/>.
 
-MusicBottle
+[MusicBottle](https://wiki.musicbrainz.org/MusicBottle)
 -----------
-[MusicBottle](https://wiki.musicbrainz.org/MusicBottle), an interface to MusicBrainz is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/musicbottle/>.
+Interface to MusicBrainz using [hosted Weblate][h] at <https://hosted.weblate.org/projects/musicbottle/>.
 
-Unknown Horizons
+[Unknown Horizons](https://www.unknown-horizons.org/)
 ----------------
-[Unknown Horizons](http://www.unknown-horizons.org/) is using [hosted Weblate][h] at <http://hosted.weblate.org/projects/uh/>.
+Uses [hosted Weblate][h] at <https://hosted.weblate.org/projects/uh/>.
 
-KLets
------
-[KLets](http://www.voicecontrolapp.com/) is using self-hosted weblate to translate their application at <http://translate.voicecontrolapp.com/>.
 
-Netzob
+[Netzob](http://www.netzob.org/)
 ------
-[Netzob](http://www.netzob.org/), a tool for reverse engineering, traffic generation and fuzzing of communication protocols is being translated at <https://qa.netzob.org/weblate>.
-
-CopyIt!
--------
-CopyIt! is a app to share your clipboard across all kinds of devices. We use Weblate to translate our apps at <http://weblate.mms-projects.net/engage/copyit/>
-
-MultiMC
--------
-<http://weblate.robotbrain.info/>
-
-Aponia
-------
-<http://translate.aponia.com/>
+Tool for reverse engineering, traffic generation and fuzzing of communication protocols
+<https://qa.netzob.org/weblate>.
 
 OpenEstate
 ----------
-<http://i18n.openestate.org/>
+<https://i18n.openestate.org/>
 
-OpenPetra
----------
-<https://weblate.openpetra.org/>
-
-MyTrails
+[MyTrails](https://www.frogsparks.com/)
 --------
-<http://weblate.frogsparks.com/>
+<https://weblate.frogsparks.com/>
 
-Foswiki
--------
-<http://translate.foswiki.org/>
-
-Sense Toolbox
--------------
-<http://l10n.sensetoolbox.com/>
-
-Luckydroid
+Memento Database
 ----------
 <http://translate.luckydroid.com/>
-
-Treasology
-----------
-<http://translate.terasology.org/>
-
-Runalyze
---------
-<http://translate.runalyze.de/>
 
 openSUSE
 --------
 <https://l10n.opensuse.org/>
 
-parolu
+[parolu](https://www.parolu.io/de/)
 ------
 <https://translate.parolu.de/>
 
@@ -93,22 +59,17 @@ MyPokerBot
 ----------
 <http://translate.mypokerbot.com/>
 
-
 PHPList
 ----------
 <https://translate.phplist.org/>
-
-TrueOS
-------
-<https://weblate.trueos.org/>
 
 MCEdit
 ------
 <http://weblate.mcedit.net/>
 
-SecureDrop
+[SecureDrop](https://securedrop.org/)
 ----------
-<http://weblate.securedrop.club/>
+<https://weblate.securedrop.org/>
 
 [elementary OS](https://elementary.io)
 -------------
@@ -126,83 +87,51 @@ SecureDrop
 ---------
 <https://weblate.itch.ovh>
 
-[PDFForge](http://www.pdfforge.org)
+[PDFForge](https://www.pdfforge.org)
 ----------
 <https://translate.pdfforge.org>
-
-[Parkitect](themeparkitect.com)
------------
-<http://translate.themeparkitect.com>
-
-[https://ayana.io](Ayana)
--------
-<https://weblate.ayana.io> saying [this](https://twitter.com/ayanadiscord/status/844945394920574978) about the use of Weblate
 
 [QuickPay](https://quickpay.net)
 ----------
 <https://translate.quickpay.net>
 
-Duniter
--------
-<https://weblate.duniter.org>
-
-telldus
+[telldus](https://telldus.com/)
 -------
 <http://developer.telldus.com/translate/>
 
-clevermobile
+[clevermobile](http://clevermobile.net)
 ------------
 <http://translate.clevermobile.net>
 
-Webtrees
+[Webtrees](https://www.webtrees.net/index.php/en/) Cloud engine, nQuire-it, Open Media Player
 --------
 <https://translate.webtrees.net>
 
-Openhub
--------
-<https://www.openhub.net/p/weblate/analyses/latest/languages_summary>
-
-ScummVM
+[ScummVM](https://www.scummvm.org/)
 -------
 <https://translations.scummvm.org>
-
-replaymod
----------
-<https://weblate.replaymod.com>
 
 asiga
 -----
 <https://www.asiga.com/translate/>
 
-kopano
+[kopano](https://kopano.io/)
 ------
 <https://translate.kopano.io>
 
-dieforvalhalla
---------------
-<http://translate.dieforvalhalla.com>
-
-facturascripts
---------------
-<https://i18n.facturascripts.com>
-
-joinmastodon
--------------
-<https://weblate.joinmastodon.org>
-
-pretix
+[pretix](https://pretix.eu/about/en/)
 -------------
 <https://translate.pretix.eu/>
 
-ODOO
+[ODOO](https://odoo-community.org/)
 -------------
 <https://translation.odoo-community.org/>
 
-MuK IT
+[MuK IT](https://mukit.at/)
 -------------
 <https://weblate.mukit.at/>
 
-Monero
+[Monero](https://web.getmonero.org/)
 -------------
 <https://translate.getmonero.org/>
 
@@ -210,13 +139,63 @@ Monero
 -------------
 <https://translate.jellyfin.org/>
 
-FreePBX
--------
-<http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!)
-
 Frozen District
 -------------
 <https://translation.frozendistrict.com/>
 (Closed source, egregious CLA)
 
 [h]:http://weblate.org/en/hosting/
+
+Needs work, instance down, unknown:
+
+[Foswiki](https://foswiki.org/)
+-------
+<http://translate.foswiki.org/>
+
+Sense Toolbox
+-------------
+<http://l10n.sensetoolbox.com/>
+
+Treasology
+----------
+<http://translate.terasology.org/>
+
+TrueOS
+------
+<https://weblate.trueos.org/>
+
+[Parkitect](https://themeparkitect.com/)
+-----------
+<http://translate.themeparkitect.com>
+
+[https://ayana.io](Ayana)
+-------
+<https://weblate.ayana.io> saying [this](https://twitter.com/ayanadiscord/status/844945394920574978) about the use of Weblate
+
+Duniter
+-------
+<https://weblate.duniter.org>
+
+Openhub
+-------
+<https://www.openhub.net/p/weblate/analyses/latest/languages_summary>
+
+replaymod
+---------
+<https://weblate.replaymod.com> down
+
+dieforvalhalla
+--------------
+<http://translate.dieforvalhalla.com> down
+
+facturascripts
+--------------
+<https://i18n.facturascripts.com> down
+
+joinmastodon
+-------------
+<https://weblate.joinmastodon.org> down
+
+FreePBX
+-------
+<http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?
