@@ -93,9 +93,10 @@ MyPokerBot
 ----------
 <http://translate.mypokerbot.com/>
 
-sensegram
----------
-<http://translate.sensegram.com/>
+
+PHPList
+----------
+<https://translate.phplist.org/>
 
 TrueOS
 ------
