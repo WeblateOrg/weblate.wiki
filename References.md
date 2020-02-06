@@ -3,23 +3,23 @@ Share Weblate translation projects not on https://hosted.weblate.org
 | Name  | Description | Weblate |
 | ------------- | ------------- | ------------- |
 |[LibreOffice](https://www.libreoffice.org/)|Office suite|<https://weblate.documentfoundation.org>
-|Fedora|Linux OS|<https://translate.fedoraproject.org/>
+|[Fedora](https://getfedora.org/)|Linux OS|<https://translate.fedoraproject.org/>
 |[elementary OS](https://elementary.io)|Linux OS|<https://l10n.elementary.io/>|
-|openSUSE|Linux OS|<https://l10n.opensuse.org/>|
+|[openSUSE](https://www.opensuse.org/)|Linux OS|<https://l10n.opensuse.org/>|
 |[Tails Website](https://tails.boum.org/)|Linux OS|<https://translate.tails.boum.org/>|
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
-|Memento Database||<http://translate.luckydroid.com/>|
+|[Memento Database](https://mementodatabase.com/)||<http://translate.luckydroid.com/>|
 |[parolu](https://www.parolu.io/de/)||<https://translate.parolu.de/>|
 |MyPokerBot||<http://translate.mypokerbot.com/>|
-|PHPList||<https://translate.phplist.org/>|
+|[PHPList](https://www.phplist.com/)||<https://translate.phplist.org/>|
 |MCEdit||<http://weblate.mcedit.net/>|
 |[SecureDrop](https://securedrop.org/)||<https://weblate.securedrop.org/>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
 |[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
-|XWiki||<https://l10n.xwiki.org/>|
+|[XWiki](https://www.xwiki.org/)||<https://l10n.xwiki.org/>|
 |[QuickPay](https://quickpay.net)||<https://translate.quickpay.net>|
 |[telldus](https://telldus.com/)||<http://developer.telldus.com/translate/>|
 |[clevermobile](http://clevermobile.net)||<http://translate.clevermobile.net>|
