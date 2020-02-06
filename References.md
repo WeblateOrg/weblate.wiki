@@ -2,29 +2,29 @@ Are you using Weblate? Please share your project here.
 
 | Name  | Description | Weblate |
 | ------------- | ------------- | ------------- |
-| [phpMyAdmin](http://www.phpmyadmin.net/)  |The most popular tool to manage MySQL. Several active translation branches and documentation| <https://hosted.weblate.org/projects/phpmyadmin/> |
-| [The Debian Administrator's Handbook](https://debian-handbook.info/) |Comprehensive book about Debian|<https://debian.weblate.org/> |
-|[OsmAnd](https://osmand.net)| | <https://hosted.weblate.org/projects/osmand/>|
+| [phpMyAdmin](http://www.phpmyadmin.net/)  |MySQL admin tool| <https://hosted.weblate.org/projects/phpmyadmin/> |
+| [The Debian Administrator's Handbook](https://debian-handbook.info/) |Debian book|<https://debian.weblate.org/> |
+|[OsmAnd](https://osmand.net)|GPS navigation| <https://hosted.weblate.org/projects/osmand/>|
 |[Freeplane](https://www.freeplane.org)|Map minding tool|
 <https://hosted.weblate.org/projects/freeplane/>|
-|[ARandR](http://christian.amsuess.com/tools/arandr/)|Another XRandR GUI|<https://hosted.weblate.org/projects/arandr/>|
-|[MusicBottle](https://wiki.musicbrainz.org/MusicBottle)|Interface to MusicBrainz|
+|[ARandR](http://christian.amsuess.com/tools/arandr/)|XRandR GUI|<https://hosted.weblate.org/projects/arandr/>|
+|[MusicBottle](https://wiki.musicbrainz.org/MusicBottle)|MusicBrainz Interface|
 <https://hosted.weblate.org/projects/musicbottle/>|
 |[Unknown Horizons](https://www.unknown-horizons.org/)||<https://hosted.weblate.org/projects/uh/>|
-|[Netzob](http://www.netzob.org/)|Tool for reverse engineering, traffic generation and fuzzing of communication protocols|<https://qa.netzob.org/weblate>.|
+|[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate||<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||
 <https://weblate.frogsparks.com/>|
 |Memento Database||<http://translate.luckydroid.com/>|
-|openSUSE||<https://l10n.opensuse.org/>|
+|[elementary OS](https://elementary.io)|Linux OS|<https://l10n.elementary.io/>|
+|[Tails Website](https://tails.boum.org/)|Linux OS|<https://translate.tails.boum.org/>|
+[UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
+|openSUSE|Linux OS|<https://l10n.opensuse.org/>|
 |[parolu](https://www.parolu.io/de/)||<https://translate.parolu.de/>|
 |MyPokerBot||<http://translate.mypokerbot.com/>|
 |PHPList||<https://translate.phplist.org/>|
 |MCEdit||<http://weblate.mcedit.net/>|
 |[SecureDrop](https://securedrop.org/)||<https://weblate.securedrop.org/>|
-|[elementary OS](https://elementary.io)||<https://l10n.elementary.io/>|
-|[Tails Website](https://tails.boum.org/)||<https://translate.tails.boum.org/>|
-[UBports](https://ubports.com)||<https://translate.ubports.com>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
 |[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
 |[QuickPay](https://quickpay.net)||<https://translate.quickpay.net>|
@@ -37,7 +37,7 @@ Are you using Weblate? Please share your project here.
 |[pretix](https://pretix.eu/about/en/)||<https://translate.pretix.eu/>|
 |[ODOO](https://odoo-community.org/)||<https://translation.odoo-community.org/>|
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
-|[Monero](https://web.getmonero.org/)||<https://translate.getmonero.org/>|
+|[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi) is a Kodi add-on||<https://translate.jellyfin.org/>|
 |Frozen District|(Closed source, egregious CLA)Needs work, instance down, unknown:|<https://translation.frozendistrict.com/>|
 |[Foswiki](https://foswiki.org/)|Projects from here need work, instance down, unknown:|<http://translate.foswiki.org/>|
@@ -50,5 +50,4 @@ Are you using Weblate? Please share your project here.
 |replaymod||<https://weblate.replaymod.com> down|
 |dieforvalhalla||<http://translate.dieforvalhalla.com> down|
 |facturascripts||<https://i18n.facturascripts.com> down|
-|joinmastodon||<https://weblate.joinmastodon.org> down|
 |FreePBX||<http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?|
