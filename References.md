@@ -152,10 +152,6 @@ Needs work, instance down, unknown:
 -------
 <http://translate.foswiki.org/>
 
-Sense Toolbox
--------------
-<http://l10n.sensetoolbox.com/>
-
 Treasology
 ----------
 <http://translate.terasology.org/>
