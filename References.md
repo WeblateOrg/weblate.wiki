@@ -2,14 +2,16 @@ Share Weblate translation projects not on https://hosted.weblate.org
 
 | Name  | Description | Weblate |
 | ------------- | ------------- | ------------- |
-|[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
-|OpenEstate|Real estate|<https://i18n.openestate.org/>|
-|[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
-|Memento Database||<http://translate.luckydroid.com/>|
+|[LibreOffice](https://www.libreoffice.org/)|Office suite|<https://weblate.documentfoundation.org>
+|Fedora|Linux OS|<https://translate.fedoraproject.org/>
 |[elementary OS](https://elementary.io)|Linux OS|<https://l10n.elementary.io/>|
 |openSUSE|Linux OS|<https://l10n.opensuse.org/>|
 |[Tails Website](https://tails.boum.org/)|Linux OS|<https://translate.tails.boum.org/>|
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
+|[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
+|OpenEstate|Real estate|<https://i18n.openestate.org/>|
+|[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
+|Memento Database||<http://translate.luckydroid.com/>|
 |[parolu](https://www.parolu.io/de/)||<https://translate.parolu.de/>|
 |MyPokerBot||<http://translate.mypokerbot.com/>|
 |PHPList||<https://translate.phplist.org/>|
@@ -17,10 +19,12 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[SecureDrop](https://securedrop.org/)||<https://weblate.securedrop.org/>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
 |[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
+|XWiki||<https://l10n.xwiki.org/>|
 |[QuickPay](https://quickpay.net)||<https://translate.quickpay.net>|
 |[telldus](https://telldus.com/)||<http://developer.telldus.com/translate/>|
 |[clevermobile](http://clevermobile.net)||<http://translate.clevermobile.net>|
 |[Webtrees](https://www.webtrees.net/index.php/en/) Cloud engine, nQuire-it, Open Media Player||<https://translate.webtrees.net>|
+|Public Knowledge Project||<https://translate.pkp.sfu.ca/>|
 |[ScummVM](https://www.scummvm.org/)||<https://translations.scummvm.org>|
 |asiga||<https://www.asiga.com/translate/>|
 |[kopano](https://kopano.io/)||<https://translate.kopano.io>|
@@ -39,4 +43,4 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |replaymod||<https://weblate.replaymod.com> down|
 |dieforvalhalla||<http://translate.dieforvalhalla.com> down|
 |facturascripts||<https://i18n.facturascripts.com> down|
-|FreePBX||<http://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?|
+|FreePBX||<https://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?|
