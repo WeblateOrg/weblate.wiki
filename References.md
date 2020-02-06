@@ -1,8 +1,8 @@
-Are you using Weblate? Please share your reference here.
+Are you using Weblate? Please share your project here.
 
 [phpMyAdmin](http://www.phpmyadmin.net/)
 ----------
-The most popular tool to manage MySQL. Several active translation branches and documentation at [hosted Weblate][h].
+The most popular tool to manage MySQL. Several active translation branches and documentation <https://hosted.weblate.org/projects/phpmyadmin/>
 
 [The Debian Administrator's Handbook](https://debian-handbook.info/)
 --------------------
@@ -11,23 +11,26 @@ Comprehensive book about Debian
 
 [OsmAnd](https://osmand.net)
 ------
-Translated with [hosted Weblate][h] at <https://hosted.weblate.org/projects/osmand/>.
+<https://hosted.weblate.org/projects/osmand/>
 
 [Freeplane](https://www.freeplane.org)
 ---------
-Map minding tool translated with [hosted Weblate][h] at <https://hosted.weblate.org/projects/freeplane/>.
+Map minding tool
+<https://hosted.weblate.org/projects/freeplane/>
 
 [ARandR](http://christian.amsuess.com/tools/arandr/)
 ------
-Another XRandR GUI, translated using [hosted Weblate][h] at <https://hosted.weblate.org/projects/arandr/>.
+Another XRandR GUI
+<https://hosted.weblate.org/projects/arandr/>
 
 [MusicBottle](https://wiki.musicbrainz.org/MusicBottle)
 -----------
-Interface to MusicBrainz using [hosted Weblate][h] at <https://hosted.weblate.org/projects/musicbottle/>.
+Interface to MusicBrainz
+<https://hosted.weblate.org/projects/musicbottle/>
 
 [Unknown Horizons](https://www.unknown-horizons.org/)
 ----------------
-Uses [hosted Weblate][h] at <https://hosted.weblate.org/projects/uh/>.
+<https://hosted.weblate.org/projects/uh/>
 
 
 [Netzob](http://www.netzob.org/)
@@ -143,8 +146,6 @@ Frozen District
 -------------
 <https://translation.frozendistrict.com/>
 (Closed source, egregious CLA)
-
-[h]:http://weblate.org/en/hosting/
 
 Needs work, instance down, unknown:
 
