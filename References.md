@@ -35,7 +35,7 @@ Are you using Weblate? Please share your project here.
 |[ODOO](https://odoo-community.org/)||<https://translation.odoo-community.org/>|
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
-|[Jellyfin](https://github.com/jellyfin/jellyfin-kodi) is a Kodi add-on||<https://translate.jellyfin.org/>|
+|[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
 |Frozen District|(Closed source, egregious CLA)Needs work, instance down, unknown:|<https://translation.frozendistrict.com/>|
 |[Foswiki](https://foswiki.org/)|Projects from here need work, instance down, unknown:|<http://translate.foswiki.org/>|
 |Treasology||<http://translate.terasology.org/>|
