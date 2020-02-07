@@ -9,7 +9,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Tails website](https://tails.boum.org/)|Linux OS|<https://translate.tails.boum.org/>|
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
 |[FreeBSD](https://www.freebsd.org/)|BSD OS|<https://translate-dev.freebsd.org/>|
-|[KDE Malayalam]|Desktop environment|<https://kde.smc.org.in/>|
+|[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
