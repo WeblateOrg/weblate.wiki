@@ -2,6 +2,8 @@ Share Weblate translation projects not on https://hosted.weblate.org
 
 | Name  | Description | Weblate |
 | ------------- | ------------- | ------------- |
+|WHO covid guidelines| COVID-19 resources |<https://anuvad.civicdatalab.in/>
+|[LibreOffice](https://www.libreoffice.org/)|Office suite|<https://weblate.documentfoundation.org>
 |[LibreOffice](https://www.libreoffice.org/)|Office suite|<https://weblate.documentfoundation.org>
 |[Fedora](https://getfedora.org/)|Linux OS|<https://translate.fedoraproject.org/>
 |[elementary OS](https://elementary.io)|Linux OS|<https://l10n.elementary.io/>|
