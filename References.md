@@ -21,7 +21,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[PHPList](https://www.phplist.com/)||<https://translate.phplist.org/>|
 |MCEdit||<http://weblate.mcedit.net/>|
 |[SecureDrop](https://securedrop.org/)||<https://weblate.securedrop.org/>|
-|LeftValues](https://leftvalues.github.io/)||<https://l10n.dmnd.sh/projects/leftvalues/leftvalues/>|
+|[LeftValues](https://leftvalues.github.io/)||<https://l10n.dmnd.sh/projects/leftvalues/leftvalues/>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
 |[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
 |[XWiki](https://www.xwiki.org/)||<https://l10n.xwiki.org/>|
