@@ -37,6 +37,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[ODOO](https://odoo-community.org/)||<https://translation.odoo-community.org/>|
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
+|[Nussygame](https://edrpg.nussygame.com/)|Game, CLA needed :(|<http://translate.nussygame.com/projects/edrpg/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
 |Frozen District|(Closed source, egregious CLA)Needs work, instance down, unknown:|<https://translation.frozendistrict.com/>|
 |[Foswiki](https://foswiki.org/)|Projects from here need work, instance down, unknown:|<http://translate.foswiki.org/>|
