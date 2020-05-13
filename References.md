@@ -13,6 +13,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[LXQt](https://lxqt.org/)|Desktop environment|<https://weblate.lxqt.org/projects/lxqt/>|
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
+|[CryptPad](https://cryptpad.fr/)|Private cloud and tools|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
 |[Memento Database](https://mementodatabase.com/)||<http://translate.luckydroid.com/>|
