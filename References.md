@@ -12,6 +12,8 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[FreeBSD](https://www.freebsd.org/)|BSD OS|<https://translate-dev.freebsd.org/>|
 |[LXQt](https://lxqt.org/)|Desktop environment|<https://weblate.lxqt.org/projects/lxqt/>|
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
+|[CoopCycle](https://coopcycle.org/en/)|a federation of bike delivery co-ops.|https://translate.coopcycle.org/projects/coopcycle/|
+|[Silence](https://silence.im/)|SMS app with encrypted SMS and MMS|https://translate.silence.dev/projects/silence/|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
@@ -37,6 +39,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[ODOO](https://odoo-community.org/)||<https://translation.odoo-community.org/>|
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
+|[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |[Nussygame](https://nussygame.com/)|Japanese-language mobile games, CLA needed :(|<http://translate.nussygame.com/projects/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
