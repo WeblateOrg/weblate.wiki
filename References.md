@@ -17,6 +17,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
+|[IONDV](https://iondv.com/portal/index)|Business app dev based on metadata and JS|https://weblate.iondv.com/projects/|
 |[Memento Database](https://mementodatabase.com/)||<http://translate.luckydroid.com/>|
 |[parolu](https://www.parolu.io/de/)||<https://translate.parolu.de/>|
 |MyPokerBot||<http://translate.mypokerbot.com/>|
