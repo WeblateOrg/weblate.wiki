@@ -10,7 +10,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Tails website](https://tails.boum.org/)|Linux OS|<https://translate.tails.boum.org/>|
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
 |[FreeBSD](https://www.freebsd.org/)|BSD OS|<https://translate-dev.freebsd.org/>|
-|[LXQt](https://lxqt.org/)|Desktop environment|<https://weblate.lxqt.org/projects/lxqt/>|
+|[LXQt](https://lxqt.github.io/)|Desktop environment|<https://translate.lxqt-project.org/>|
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |[CoopCycle](https://coopcycle.org/en/)|a federation of bike delivery co-ops.|https://translate.coopcycle.org/projects/coopcycle/|
 |[Silence](https://silence.im/)|SMS app with encrypted SMS and MMS|https://translate.silence.dev/projects/silence/|
