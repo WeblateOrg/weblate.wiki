@@ -11,6 +11,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
 |[FreeBSD](https://www.freebsd.org/)|BSD OS|<https://translate-dev.freebsd.org/>|
 |[LXQt](https://lxqt.github.io/)|Desktop environment|<https://translate.lxqt-project.org/>|
+|[UKUI](https://www.ukui.org/)|Desktop environment|<https://weblate.ubuntukylin.com/>
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |Bubu (a person)|Shared project instance|<https://weblate.bubu1.eu/>|
 |[Control Center-Lightmeter](https://gitlab.com/lightmeter/controlcenter)|Mailtech monitoring and management application|<https://translate.lightmeter.io/>|
