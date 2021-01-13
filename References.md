@@ -49,6 +49,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
 |[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
+|[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |[Nussygame](https://nussygame.com/)|Japanese-language mobile games, CLA needed :(|<http://translate.nussygame.com/projects/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
