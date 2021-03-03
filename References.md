@@ -20,6 +20,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[CoopCycle](https://coopcycle.org/en/)|a federation of bike delivery co-ops.|https://translate.coopcycle.org/projects/coopcycle/|
 |[Silence](https://silence.im/)|SMS app with encrypted SMS and MMS|https://translate.silence.dev/projects/silence/|
 |[Anem per feina](https://github.com/GeeksCAT/anem-per-feina)|Curated job portal|https://weblate.geekscat.org/projects/anem-per-feina/|
+|[ioBroker](https://www.iobroker.net/)|Automation platform software|<https://weblate.iobroker.net/projects/>|
 |[Ustad Mobile](https://www.ustadmobile.com/lms/)|Online and offline learning sharing platform|https://weblate.ustadmobile.com/projects/ustad-mobile/|
 |[AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher)|Makes your Linux desktop AppImage ready™|<https://translate.assassinate-you.net/projects/appimagelauncher/>|
 |[PicoTorrent](https://picotorrent.org/)|Windows BitTorrent client low on memory|https://translate.picotorrent.org/projects/picotorrent/|
