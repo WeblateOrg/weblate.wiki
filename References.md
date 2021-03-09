@@ -84,3 +84,33 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |facturascripts||<https://i18n.facturascripts.com> down|
 |[Sangoma](https://weblate.freepbx.org/)|FreePBX, Sangoma, Zulu|<https://weblate.sangoma.com/component-list/all-components/>|
 |FreePBX||<https://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?|
+
+
+Various other projects. Don't add anything from here unless libre software with full code.
+
+- https://bon.weblate.cloud/accounts/login/?next=/projects/
+- https://translate.eman.dev/projects/
+- https://weblate.magicpods.app/projects/
+- https://weblate.ilocit.com/accounts/login/?next=/projects/
+- weblate.blackboxembedded.com/projects/
+- https://translations.cfx.re/projects/citizenfx/
+- https://translate.checkmk.com/projects/
+- https://dyson.weblate.org/accounts/login/?next=/
+- i18n.foe-helper.com/projects/
+- https://translate.servarr.com/accounts/login/?next=/projects/
+- https://nihongoka.games
+- https://weblate.exz.me/accounts/login/?next=/projects/
+- https://i18n.powercord.dev/projects/
+- https://weblate.makina-corpus.net/accounts/login/?next=/projects/
+- https://translations.mediamonkey.com/projects/
+- https://translations.cfx.re/projects
+- https://translate.checkmk.com translate.nussygame.com/projects/
+- https://weblate.alelec.net https://weblate.ucs.ru/projects/
+- https://translate.beamng.com/projects/
+- https://translate.furkot.com/projects/furkot/
+- https://weblate.smithmicro.com/accounts/login/?next=/projects/
+- https://tra.bgforge.net https://weblate.eso-spolszczenie.eu/projects/
+- https://translations.artefactual.com/projects/atom/
+- https://translate.spritmonitor.de/projects/spritmonitor/
+- https://translate.zoiper.com 
+- https://translate.mysms.com/
