@@ -17,6 +17,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |Bubu (a person)|Shared project instance|<https://weblate.bubu1.eu/>|
 |[Open Journal Systems](https://pkp.sfu.ca)|Scholarly publishing|<https://translate.pkp.sfu.ca/projects/ojs/#components>|
 |QCAD(https://qcad.org/en/)|CAD software|<https://translate.qcad.org/projects/qcad/#components>
+|[BOLTS](https://www.bolts-library.org/en/index.html)|Engineering specs|  <https://weblate.stbuehler.de/projects/BOLTS/#components>|
 |Matrix/[Element](https://element.io/)/[Ditto](https://www.dittochat.org/)/[Nio](https://nio.chat/)|Decentralized chat|<https://translate.element.io/projects/>|
 |[nheko](https://github.com/Nheko-Reborn/nheko)|Matrix client|<https://weblate.nheko.im/projects/nheko/nheko-master/>
 |[Mattermost](https://mattermost.com)|Enterprise team collaboration and messaging|<https://translate.mattermost.com/>|
