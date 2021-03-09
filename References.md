@@ -57,6 +57,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
 |[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
+|Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
 |[Nussygame](https://nussygame.com/)|Japanese-language mobile games, CLA needed :(|<http://translate.nussygame.com/projects/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
 |Frozen District|(Closed source, egregious CLA)Needs work, instance down, unknown:|<https://translation.frozendistrict.com/>|
