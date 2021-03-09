@@ -15,6 +15,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[UKUI](https://www.ukui.org/)|Desktop environment|<https://weblate.ubuntukylin.com/>
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |Bubu (a person)|Shared project instance|<https://weblate.bubu1.eu/>|
+|[Open Journal Systems](https://pkp.sfu.ca)|Scholarly publishing|<https://translate.pkp.sfu.ca/projects/ojs/#components>|
 |Matrix/[Element](https://element.io/)/[Ditto](https://www.dittochat.org/)/[Nio](https://nio.chat/)|Decentralized chat|<https://translate.element.io/projects/>|
 |[Mattermost](https://mattermost.com)|Enterprise team collaboration and messaging|<https://translate.mattermost.com/>|
 |[Control Center-Lightmeter](https://gitlab.com/lightmeter/controlcenter)|Mailtech monitoring and management application|<https://translate.lightmeter.io/>|
