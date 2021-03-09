@@ -33,6 +33,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[PicoTorrent](https://picotorrent.org/)|Windows BitTorrent client low on memory|https://translate.picotorrent.org/projects/picotorrent/|
 |[Flarum](https://flarum.org/)|Forum software|https://weblate.rob006.net/projects/flarum/|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
+|MIT AppInventor(http://appinventor.mit.edu/)|Software dev help|<https://weblate.appinventor.mit.edu/projects/appinventor/>|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
 |[IONDV](https://iondv.com/portal/index)|Business app dev based on metadata and JS|https://weblate.iondv.com/projects/|
@@ -56,12 +57,12 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[ScummVM](https://www.scummvm.org/)||<https://translations.scummvm.org>|
 |asiga||<https://www.asiga.com/translate/>|
 |[kopano](https://kopano.io/)||<https://translate.kopano.io>|
-|[pretix](https://pretix.eu/about/en/)||<https://translate.pretix.eu/>|
 |[ODOO](https://odoo-community.org/)||<https://translation.odoo-community.org/>|
 |[MuK IT](https://mukit.at/)||<https://weblate.mukit.at/>|
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
 |[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
 |[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
+|[pretix](https://pretix.eu/about/en/)|Ticketing system, CoC|<https://translate.pretix.eu/>|
 [Revolutionary Games Studio(https://revolutionarygamesstudio.com/)|Thrive game| <https://translate.revolutionarygamesstudio.com/projects/thrive/>|
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
