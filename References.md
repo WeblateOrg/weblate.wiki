@@ -32,6 +32,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
 |[IONDV](https://iondv.com/portal/index)|Business app dev based on metadata and JS|https://weblate.iondv.com/projects/|
 |[Memento Database](https://mementodatabase.com/)||<http://translate.luckydroid.com/>|
+|[OTOBO](https://otobo.de/de/community/)|Open ticket system|<https://translate.otobo.org/>
 |[parolu](https://www.parolu.io/de/)||<https://translate.parolu.de/>|
 |MyPokerBot||<http://translate.mypokerbot.com/>|
 |[PHPList](https://www.phplist.com/)||<https://translate.phplist.org/>|
@@ -68,4 +69,5 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |replaymod||<https://weblate.replaymod.com> down|
 |dieforvalhalla||<http://translate.dieforvalhalla.com> down|
 |facturascripts||<https://i18n.facturascripts.com> down|
+|[Sangoma](https://weblate.freepbx.org/)|FreePBX, Sangoma, Zulu|<https://weblate.sangoma.com/component-list/all-components/>|
 |FreePBX||<https://weblate.freepbx.org/> http://literature.schmoozecom.com/EUA/CodeSubmissionsAgreement.pdf Code submission agreement needed to contribute (!) down?|
