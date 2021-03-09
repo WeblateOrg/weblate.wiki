@@ -42,6 +42,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[LeftValues](https://leftvalues.github.io/)||<https://l10n.dmnd.sh/projects/leftvalues/leftvalues/>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
 |[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
+|[IITC](https://iitc.app)|Ingress Intel Total Conversion|<https://weblate.iitc.app/projects/iitc-ce>
 |[XWiki](https://www.xwiki.org/)||<https://l10n.xwiki.org/>|
 |[QuickPay](https://quickpay.net)||<https://translate.quickpay.net>|
 |[telldus](https://telldus.com/)||<http://developer.telldus.com/translate/>|
