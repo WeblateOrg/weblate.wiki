@@ -18,8 +18,10 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Open Journal Systems](https://pkp.sfu.ca)|Scholarly publishing|<https://translate.pkp.sfu.ca/projects/ojs/#components>|
 |QCAD(https://qcad.org/en/)|CAD software|<translate.qcad.org/projects/qcad/#components>
 |Matrix/[Element](https://element.io/)/[Ditto](https://www.dittochat.org/)/[Nio](https://nio.chat/)|Decentralized chat|<https://translate.element.io/projects/>|
+|[nheko](https://github.com/Nheko-Reborn/nheko)|Matrix client|<https://weblate.nheko.im/projects/nheko/nheko-master/>
 |[Mattermost](https://mattermost.com)|Enterprise team collaboration and messaging|<https://translate.mattermost.com/>|
 |[Control Center-Lightmeter](https://gitlab.com/lightmeter/controlcenter)|Mailtech monitoring and management application|<https://translate.lightmeter.io/>|
+|[Dataskydd](hhttps://github.com/andersju/webbkoll)|Webbkoll, website privacy checker|<https://weblate.dataskydd.net/projects/webbkoll>
 |[Elypia](https://elypia.org)|Libre software utilization|<https://i18n.elypia.org/>|
 |[CoopCycle](https://coopcycle.org/en/)|a federation of bike delivery co-ops.|https://translate.coopcycle.org/projects/coopcycle/|
 |[Silence](https://silence.im/)|SMS app with encrypted SMS and MMS|https://translate.silence.dev/projects/silence/|
