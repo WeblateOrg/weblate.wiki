@@ -11,6 +11,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 [UBports](https://ubports.com)|Linux device OS|<https://translate.ubports.com>|
 |[FreeBSD](https://www.freebsd.org/)|BSD OS|<https://translate-dev.freebsd.org/>|
 |[LXQt](https://lxqt.github.io/)|Desktop environment|<https://translate.lxqt-project.org/>|
+|[Solus](https://getsol.us/home/)|Budgie desktop environment|<https://translate.getsol.us/>|
 |[UKUI](https://www.ukui.org/)|Desktop environment|<https://weblate.ubuntukylin.com/>
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |Bubu (a person)|Shared project instance|<https://weblate.bubu1.eu/>|
@@ -25,6 +26,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Ustad Mobile](https://www.ustadmobile.com/lms/)|Online and offline learning sharing platform|https://weblate.ustadmobile.com/projects/ustad-mobile/|
 |[AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher)|Makes your Linux desktop AppImage ready™|<https://translate.assassinate-you.net/projects/appimagelauncher/>|
 |[PicoTorrent](https://picotorrent.org/)|Windows BitTorrent client low on memory|https://translate.picotorrent.org/projects/picotorrent/|
+|[Flarum](https://flarum.org/)|Forum software|https://weblate.rob006.net/projects/flarum/|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
