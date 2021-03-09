@@ -18,6 +18,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Open Journal Systems](https://pkp.sfu.ca)|Scholarly publishing|<https://translate.pkp.sfu.ca/projects/ojs/#components>|
 |QCAD(https://qcad.org/en/)|CAD software|<https://translate.qcad.org/projects/qcad/#components>
 |[BOLTS](https://www.bolts-library.org/en/index.html)|Engineering specs|  <https://weblate.stbuehler.de/projects/BOLTS/#components>|
+|[Kontalk](https://www.kontalk.org)|Chat client|https://translate.kontalk.org/|
 |Matrix/[Element](https://element.io/)/[Ditto](https://www.dittochat.org/)/[Nio](https://nio.chat/)|Decentralized chat|<https://translate.element.io/projects/>|
 |[nheko](https://github.com/Nheko-Reborn/nheko)|Matrix client|<https://weblate.nheko.im/projects/nheko/nheko-master/>
 |[Mattermost](https://mattermost.com)|Enterprise team collaboration and messaging|<https://translate.mattermost.com/>|
@@ -47,7 +48,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[SecureDrop](https://securedrop.org/)||<https://weblate.securedrop.org/>|
 |[LeftValues](https://leftvalues.github.io/)||<https://l10n.dmnd.sh/projects/leftvalues/leftvalues/>|
 |[itch.io](https://itch.io)||<https://weblate.itch.ovh>|
-|[PDFForge](https://www.pdfforge.org)||<https://translate.pdfforge.org>|
+|[PDFForge](https://www.pdfforge.org)|PDF creator|<https://translate.pdfforge.org>|
 |[IITC](https://iitc.app)|Ingress Intel Total Conversion|<https://weblate.iitc.app/projects/iitc-ce>
 |[XWiki](https://www.xwiki.org/)||<https://l10n.xwiki.org/>|
 |[QuickPay](https://quickpay.net)||<https://translate.quickpay.net>|
@@ -67,6 +68,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 [Revolutionary Games Studio(https://revolutionarygamesstudio.com/)|Thrive game| <https://translate.revolutionarygamesstudio.com/projects/thrive/>|
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
+|Funkwhale|Shared project instance, Otter, Funkwhale CLA|<https://translate.funkwhale.audio/projects/>
 |Rikka apps|Many projects, some distribution limitation|<https://weblate.rikka.app/projects/>|
 |[Nussygame](https://nussygame.com/)|Japanese-language mobile games, CLA needed :(|<http://translate.nussygame.com/projects/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
