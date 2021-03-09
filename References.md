@@ -57,6 +57,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[Monero](https://web.getmonero.org/)|Cryptocurrency|<https://translate.getmonero.org/>|
 |[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
 |[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
+[Revolutionary Games Studio(https://revolutionarygamesstudio.com/)|Thrive game| <https://translate.revolutionarygamesstudio.com/projects/thrive/>|
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
 |Rikka apps|Many projects, some distribution limitation|<https://weblate.rikka.app/projects/>|
