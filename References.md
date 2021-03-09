@@ -23,6 +23,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |Matrix/[Element](https://element.io/)/[Ditto](https://www.dittochat.org/)/[Nio](https://nio.chat/)|Decentralized chat|<https://translate.element.io/projects/>|
 |[nheko](https://github.com/Nheko-Reborn/nheko)|Matrix client|<https://weblate.nheko.im/projects/nheko/nheko-master/>
 |[Mattermost](https://mattermost.com)|Enterprise team collaboration and messaging|<https://translate.mattermost.com/>|
+|[Tusky](https://tusky.app/)|Fediverse client|<https://weblate.tusky.app/projects/tusky/>|
 |[Control Center-Lightmeter](https://gitlab.com/lightmeter/controlcenter)|Mailtech monitoring and management application|<https://translate.lightmeter.io/>|
 |[Dataskydd](hhttps://github.com/andersju/webbkoll)|Webbkoll, website privacy checker|<https://weblate.dataskydd.net/projects/webbkoll>|
 |[Volumio](https://volumio.org/)|Audiophile audio player|https://translation.volumio.org/projects/|
