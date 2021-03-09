@@ -58,6 +58,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
+|Rikka apps|Many projects, some distribution limitation|<https://weblate.rikka.app/projects/>|
 |[Nussygame](https://nussygame.com/)|Japanese-language mobile games, CLA needed :(|<http://translate.nussygame.com/projects/>|
 |[Jellyfin](https://github.com/jellyfin/jellyfin-kodi)|Kodi add-on|<https://translate.jellyfin.org/>|
 |Frozen District|(Closed source, egregious CLA)Needs work, instance down, unknown:|<https://translation.frozendistrict.com/>|
