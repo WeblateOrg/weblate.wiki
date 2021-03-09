@@ -15,6 +15,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[UKUI](https://www.ukui.org/)|Desktop environment|<https://weblate.ubuntukylin.com/>
 |[KDE Malayalam](https://github.com/subins2000/kde-weblate)|Desktop environment|<https://kde.smc.org.in/>|
 |Bubu (a person)|Shared project instance|<https://weblate.bubu1.eu/>|
+|nubecula (a person)|Shared project instance. Harbour projects|<https://weblate.nubecula.org/>
 |[Open Journal Systems](https://pkp.sfu.ca)|Scholarly publishing|<https://translate.pkp.sfu.ca/projects/ojs/#components>|
 |QCAD(https://qcad.org/en/)|CAD software|<https://translate.qcad.org/projects/qcad/#components>
 |[BOLTS](https://www.bolts-library.org/en/index.html)|Engineering specs|  <https://weblate.stbuehler.de/projects/BOLTS/#components>|
