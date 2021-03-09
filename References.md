@@ -37,7 +37,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[PicoTorrent](https://picotorrent.org/)|Windows BitTorrent client low on memory|https://translate.picotorrent.org/projects/picotorrent/|
 |[Flarum](https://flarum.org/)|Forum software|https://weblate.rob006.net/projects/flarum/|
 |[Netzob](http://www.netzob.org/)|Reverse engineering, traffic generation and fuzzing communication protocols|<https://qa.netzob.org/weblate>.|
-|MIT AppInventor(http://appinventor.mit.edu/)|Software dev help|<https://weblate.appinventor.mit.edu/projects/appinventor/>|
+|[MIT AppInventor](http://appinventor.mit.edu/)|Software dev help|<https://weblate.appinventor.mit.edu/projects/appinventor/>|
 |OpenEstate|Real estate|<https://i18n.openestate.org/>|
 |[MyTrails](https://www.frogsparks.com/)||<https://weblate.frogsparks.com/>|
 |[IONDV](https://iondv.com/portal/index)|Business app dev based on metadata and JS|https://weblate.iondv.com/projects/|
@@ -67,7 +67,7 @@ Share Weblate translation projects not on https://hosted.weblate.org
 |[OTRS](https://otrs.com/)||https://translate.otrs.com/|web-based corporate ticketing system|https://translate.otrs.com/|
 |[KODI](https://kodi.tv/)|Entertainment centre, CoC|<https://kodi.weblate.cloud/>
 |[pretix](https://pretix.eu/about/en/)|Ticketing system, CoC|<https://translate.pretix.eu/>|
-[Revolutionary Games Studio(https://revolutionarygamesstudio.com/)|Thrive game| <https://translate.revolutionarygamesstudio.com/projects/thrive/>|
+[Revolutionary Games Studio](https://revolutionarygamesstudio.com/)|Thrive game| <https://translate.revolutionarygamesstudio.com/projects/thrive/>|
 |[CryptPad](https://cryptpad.fr/)|Private cloud and tools, CoC|<https://weblate.cryptpad.fr/projects/cryptpad/>
 |Frostnerd|Shared project instance CLA|<https://weblate.frostnerd.com/projects/>|
 |Funkwhale|Shared project instance, Otter, Funkwhale CLA|<https://translate.funkwhale.audio/projects/>
