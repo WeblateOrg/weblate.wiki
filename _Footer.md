@@ -1,1 +1,1 @@
-Feel free to contribute to this user edited wiki. For official documentation see https://docs.weblate.org/.
+This wiki is obsolete. The documentation is available at https://docs.weblate.org/
