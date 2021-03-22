@@ -1,3 +1,5 @@
+**Please use [Discover Weblate](https://weblate.org/discover/) to list your Weblate server publicly, this wiki page is going to be removed.**
+
 Share Weblate translation projects not on https://hosted.weblate.org
 
 | Name  | Description | Weblate |
